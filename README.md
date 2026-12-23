@@ -2,7 +2,7 @@
 
 A React app to keep track of job applications.
 
-**Live demo:** (add link)
+**Live demo:** "https://job-application-tracker-neon-alpha.vercel.app"
 
 ## Features
 - Add, edit and delete applications
