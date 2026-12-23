@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; background: #f4f5f7; color: #222; }
+main { max-width: 600px; margin: 40px auto; padding: 0 16px; }
+form, li { display: flex; flex-wrap: wrap; gap: 8px; }
+input { flex: 1; }
+input, select, button { padding: 8px; }
+ul { list-style: none; padding: 0; }
+li { background: white; padding: 12px; margin-bottom: 8px; border-radius: 8px; align-items: center; }
+li span { flex: 1; }
+.stats, .toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.stats span { background: white; padding: 8px 12px; border-radius: 8px; }
